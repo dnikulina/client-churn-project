@@ -1,0 +1,10 @@
+.venv/
+.git/
+.gitignore
+data/
+*.ipynb
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+screenshots/
